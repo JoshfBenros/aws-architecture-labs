@@ -7,6 +7,7 @@ I use these designs and hands-on labs to explore how AWS services work together 
 | Design | Key concepts | Status |
 | --- | --- | --- |
 | [001 — University IT Ticketing](designs/001-university-ticketing/) | High availability, load balancing, Auto Scaling, SNS and SQS | Designed |
+| [002 — Hybrid Reporting Network](designs/002-hybrid-reporting/) | VPC routing, S3 gateway endpoints, Site-to-Site VPN and private EC2 administration | Designed |
 
 ## Hands-on labs
 
